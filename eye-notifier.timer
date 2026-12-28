@@ -1,0 +1,11 @@
+[Unit]
+Description=20-20-20 護眼提醒定時器（週一至週五 09:00~18:00 每 20 分鐘）
+
+[Timer]
+# 星期一至星期五：早上 09:00 到下午 17:40 每 20 分鐘一次，以及 18:00 整
+OnCalendar=Mon..Fri 09..17:00,20,40:00
+OnCalendar=Mon..Fri 18:00:00
+Persistent=false
+
+[Install]
+WantedBy=timers.target

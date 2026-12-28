@@ -1,0 +1,8 @@
+[Unit]
+Description=20-20-20 護眼提醒服務
+After=graphical-session.target
+
+[Service]
+Type=oneshot
+# 安裝時由 install.sh 動態替換為實際專案路徑
+ExecStart=__SCRIPT_DIR__/eye_notifier.sh
